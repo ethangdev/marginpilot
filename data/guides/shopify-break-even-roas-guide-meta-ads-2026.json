@@ -1,0 +1,36 @@
+{
+  "slug": "shopify-break-even-roas-guide-meta-ads-2026",
+  "title": "Shopify Break-Even ROAS: The Exact Math Before Scaling Meta Ads in 2026",
+  "date": "2026-12-20",
+  "default_platform": "shopify",
+  "summary": "Exact 2026 Shopify fee math, break-even ROAS benchmarks, and pricing guardrails for shopify break even roas calculator formula.",
+  "sections": [
+    {
+      "heading": "1. Current 2026 Shopify Fee Reality",
+      "body": "Self-hosted storefront with Shopify Payments (2.9% + $0.30 on Basic) and zero marketplace referral cut. On a typical $49.00 order under the Basic ($39/mo) \u2014 2.9% + $0.30 tier, platform and payment fees alone remove $1.72 (3.5% of gross order value) before product COGS ($12.50), shipping ($5.50), or ads."
+    },
+    {
+      "heading": "2. Break-Even ROAS & Max Target CPA Math",
+      "body": "After subtracting COGS, shipping, fulfillment, and platform fees, this benchmark order leaves $29.28 in contribution profit before ad spend. That sets your hard Break-Even ROAS at 1.67x and your absolute ceiling CPA at $29.28. Any ad set above that CPA loses cash on every click."
+    },
+    {
+      "heading": "3. How Many Daily Orders Equal $100/Day Net Profit",
+      "body": "At an ad CPA of $14.00, net profit settles at $15.28 per order. Hitting $100/day net profit (~$3,000/month) requires roughly 7 orders per day. Raising average order value with 2-pack bundles or trimming COGS by $1.50 cuts that required daily order volume significantly."
+    },
+    {
+      "heading": "4. Actionable Margin Checklist",
+      "body": "Audit every SKU individually rather than relying on blended store averages. Test a 10% price increase or shipping spread adjustment in the interactive calculator below, and compare Shopify side by side with Shopify, Etsy, Amazon FBA, and TikTok Shop."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a safe net profit margin on Shopify in 2026?",
+      "a": "Most resilient Shopify sellers target 20%\u201330% net profit margin after all fees, shipping, return reserves, and ads."
+    },
+    {
+      "q": "How do I quickly test multiple Shopify SKUs at once?",
+      "a": "Use the MarginPilot Bulk CSV SKU Profitability Auditor below to flag negative-margin items and export an audited sheet in seconds."
+    }
+  ],
+  "overrides": {}
+}
