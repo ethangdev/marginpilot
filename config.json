@@ -1,0 +1,63 @@
+{
+  "brand": {
+    "name": "MarginPilot",
+    "tagline": "2026 E-Commerce Profit, Fee & Break-Even ROAS Calculator Suite",
+    "site_url": "https://YOUR_USERNAME.github.io/marginpilot",
+    "contact_email": "hello@example.com",
+    "year": 2026
+  },
+  "monetization": {
+    "pro_product_name": "MarginPilot Pro + Master Seller Workbook",
+    "pro_price_display": "$29",
+    "pro_billing_note": "One-time payment • Lifetime updates",
+    "checkout_url": "https://YOUR_STORE.lemonsqueezy.com/checkout/buy/REPLACE_WITH_VARIANT_ID",
+    "license_provider": "lemonsqueezy",
+    "lemonsqueezy_validate_url": "https://api.lemonsqueezy.com/v1/licenses/validate",
+    "gumroad_product_id": "",
+    "demo_license_key": "MP-DEMO-2026",
+    "newsletter_action_url": "",
+    "newsletter_provider_note": "Paste your free Formspree, Buttondown, or Beehiiv form endpoint here"
+  },
+  "affiliates": {
+    "shopify": {
+      "title": "Launch on Shopify ($1/mo intro trial)",
+      "description": "Keep 97% of every sale with Shopify Payments instead of paying 15%+ marketplace referral fees.",
+      "cta": "Start Shopify Trial",
+      "url": "https://shopify.pxf.io/REPLACE_WITH_YOUR_ID",
+      "badge": "Lowest Platform Fees"
+    },
+    "printify": {
+      "title": "Cut POD Base Costs with Printify",
+      "description": "Compare 90+ print providers and unlock up to 20% lower blank + print costs on best-selling apparel and mugs.",
+      "cta": "Compare Printify Prices",
+      "url": "https://try.printify.com/REPLACE_WITH_YOUR_ID",
+      "badge": "Best for POD Margins"
+    },
+    "shipping": {
+      "title": "Save up to 89% on USPS & UPS Labels",
+      "description": "Slash per-order shipping costs with commercial carrier rates and zero monthly subscription fees.",
+      "cta": "Get Discounted Shipping",
+      "url": "https://www.pirateship.com/?ref=REPLACE_WITH_YOUR_ID",
+      "badge": "Save $2-$5 / Order"
+    },
+    "accounting": {
+      "title": "Automate Marketplace Accounting (A2X)",
+      "description": "Reconcile Amazon FBA, Shopify, Etsy, and eBay payouts automatically without spreadsheet errors.",
+      "cta": "Try A2X Free",
+      "url": "https://www.a2xaccounting.com/?ref=REPLACE_WITH_YOUR_ID",
+      "badge": "Seller Favorite"
+    },
+    "amazon_research": {
+      "title": "Find High-Margin Amazon Products",
+      "description": "Validate demand, FBA fees, and competitor ad spend before ordering inventory.",
+      "cta": "Explore Product Research",
+      "url": "https://crushtrk.com/REPLACE_WITH_YOUR_ID",
+      "badge": "FBA Scaling Tool"
+    }
+  },
+  "automation": {
+    "daily_posts_enabled": true,
+    "webhook_url_env": "NOTIFY_WEBHOOK_URL",
+    "gemini_api_key_env": "GEMINI_API_KEY"
+  }
+}

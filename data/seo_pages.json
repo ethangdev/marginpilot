@@ -1,0 +1,332 @@
+[
+  {
+    "slug": "calculators/shopify-profit-calculator",
+    "category": "Core Calculators",
+    "title": "Shopify Profit & Fee Calculator (2026) — Break-Even ROAS & Net Margin",
+    "meta_description": "Calculate exact 2026 Shopify Payments fees (2.9% + $0.30), break-even ROAS, max CPA, and net profit per order. Compare Basic, Grow, and Advanced plans instantly.",
+    "h1": "Shopify Profit, Fee & Break-Even ROAS Calculator (2026)",
+    "lead": "Model Shopify Basic, Grow, or Advanced processing fees, ad CPA, shipping, and returns in real time—plus see exactly how many daily orders hit your profit target.",
+    "default_platform": "shopify",
+    "overrides": { "sale_price": 49.00, "cogs": 12.50, "shipping_cost": 5.50, "ad_cpa": 14.00 },
+    "faqs": [
+      { "q": "What are Shopify's payment processing fees in 2026?", "a": "On Shopify Payments, standard US online card rates are 2.9% + $0.30 on Basic, 2.7% + $0.30 on Grow, and 2.5% + $0.30 on Advanced. Using a third-party gateway adds an extra 0.5% to 2% surcharge." },
+      { "q": "What is a good break-even ROAS for a Shopify store?", "a": "Most healthy DTC Shopify brands aim for a break-even ROAS under 1.6x–1.8x (meaning 55%+ contribution margin before ads). If your break-even ROAS exceeds 2.2x, paid Meta or TikTok ads become hard to scale." }
+    ]
+  },
+  {
+    "slug": "calculators/etsy-fee-calculator",
+    "category": "Core Calculators",
+    "title": "Etsy Fee & Profit Calculator (2026) — Includes Offsite Ads & Listing Fees",
+    "meta_description": "Free 2026 Etsy seller fee calculator. Includes the $0.20 listing fee, 6.5% transaction fee on item + shipping, 3% + $0.25 US processing, and 12%/15% Offsite Ads.",
+    "h1": "Etsy Seller Fee & Profit Calculator (2026)",
+    "lead": "See your exact Etsy take-home profit after the $0.20 listing fee, 6.5% transaction cut on item + shipping, Etsy Payments processing, and optional or mandatory Offsite Ads.",
+    "default_platform": "etsy",
+    "overrides": { "sale_price": 34.00, "shipping_charged": 4.99, "cogs": 9.00, "shipping_cost": 4.60, "ad_cpa": 3.50 },
+    "faqs": [
+      { "q": "Does Etsy charge 6.5% on shipping too?", "a": "Yes. Etsy's 6.5% transaction fee applies to the total order amount, including the item price, shipping charged to the buyer, and gift wrapping." },
+      { "q": "When are Etsy Offsite Ads mandatory?", "a": "Once your shop exceeds $10,000 USD in sales over a rolling 365-day period, Offsite Ads become mandatory at a reduced 12% fee on ad-attributed orders (down from 15% for smaller shops)." }
+    ]
+  },
+  {
+    "slug": "calculators/amazon-fba-profit-calculator",
+    "category": "Core Calculators",
+    "title": "Amazon FBA Profit & Fee Calculator (2026) — Referral, Fulfillment & PPC",
+    "meta_description": "Estimate 2026 Amazon FBA net profit, 15% referral fee, FBA fulfillment tier cost, return allowance, and break-even ACOS/ROAS before sourcing inventory.",
+    "h1": "Amazon FBA Profit, Fee & PPC Calculator (2026)",
+    "lead": "Account for Amazon's 15% referral fee, FBA pick-and-pack fulfillment, inbound freight, 5% return allowance, and Sponsored Products PPC before placing a supplier PO.",
+    "default_platform": "amazon_fba",
+    "overrides": { "sale_price": 32.99, "cogs": 7.20, "shipping_cost": 1.15, "fulfillment_fee": 4.75, "ad_cpa": 4.95 },
+    "faqs": [
+      { "q": "How much total percentage does Amazon FBA take?", "a": "Combining the standard 15% referral fee with FBA fulfillment and storage typically puts total Amazon fees between 30% and 40% of retail price, before PPC ad spend." },
+      { "q": "What net margin should Amazon FBA sellers target?", "a": "Target at least 20%–25% net profit margin after PPC and returns so you have enough buffer for Q4 storage spikes and promotional discounts." }
+    ]
+  },
+  {
+    "slug": "calculators/ebay-fee-calculator",
+    "category": "Core Calculators",
+    "title": "eBay Fee & Profit Calculator (2026) — 13.6% Final Value & Promoted Listings",
+    "meta_description": "Calculate 2026 eBay seller fees accurately: 13.6% final value fee, $0.40 per-order fee, category exceptions, and Promoted Listings ad rates.",
+    "h1": "eBay Final Value Fee & Profit Calculator (2026)",
+    "lead": "Calculate exact eBay payout and ROI across standard 13.6% categories, books/media, musical instruments, and Promoted Listings campaigns.",
+    "default_platform": "ebay",
+    "overrides": { "sale_price": 45.00, "shipping_charged": 6.50, "cogs": 16.00, "shipping_cost": 5.80, "ad_cpa": 0.00 },
+    "faqs": [
+      { "q": "What is eBay's final value fee in 2026?", "a": "In most categories, eBay charges roughly 13.6% of the total amount of the sale plus $0.40 per order ($0.30 for orders $10 or less)." },
+      { "q": "Are Promoted Listings fees charged on top of Final Value Fees?", "a": "Yes. If a buyer clicks your Promoted Listing and purchases, eBay charges your chosen ad rate percentage on top of the standard final value fee." }
+    ]
+  },
+  {
+    "slug": "calculators/tiktok-shop-profit-calculator",
+    "category": "Core Calculators",
+    "title": "TikTok Shop Profit & Affiliate Commission Calculator (2026)",
+    "meta_description": "Calculate 2026 TikTok Shop net margins after the 6% US referral fee, 10%–20% creator affiliate commissions, shipping, and ad spend.",
+    "h1": "TikTok Shop Fee & Creator Affiliate Profit Calculator (2026)",
+    "lead": "Model TikTok Shop's 6% US referral fee alongside 10%–20% creator affiliate payouts so viral videos generate cash—not surprise losses.",
+    "default_platform": "tiktok_shop",
+    "overrides": { "sale_price": 29.99, "cogs": 6.50, "shipping_cost": 4.80, "ad_cpa": 2.00 },
+    "faqs": [
+      { "q": "How much is TikTok Shop's seller commission in 2026?", "a": "TikTok Shop charges $0/month to list and a standard 6% referral fee across most US product categories." },
+      { "q": "What creator affiliate commission rate should I offer on TikTok Shop?", "a": "Most top-performing brands offer 10%–15% open affiliate commission and up to 20% for top creators—only if their unit economics leave at least 20%+ net profit afterward." }
+    ]
+  },
+  {
+    "slug": "calculators/print-on-demand-margin-calculator",
+    "category": "Core Calculators",
+    "title": "Print-on-Demand (POD) Profit Calculator (2026) — Printify, Printful & Etsy",
+    "meta_description": "Calculate exact Print-on-Demand profit margins for t-shirts, hoodies, and mugs sold on Etsy, Shopify, or TikTok Shop with Printify or Printful.",
+    "h1": "Print-on-Demand (POD) Profit & Pricing Calculator (2026)",
+    "lead": "Price Printify and Printful apparel, mugs, and wall art profitably on Etsy, Shopify, or TikTok Shop after blank costs, shipping spread, and ads.",
+    "default_platform": "pod",
+    "overrides": { "sale_price": 28.99, "shipping_charged": 4.99, "cogs": 10.85, "shipping_cost": 4.75, "ad_cpa": 3.00 },
+    "faqs": [
+      { "q": "What is a realistic profit margin for Print-on-Demand?", "a": "Well-priced POD sellers target 25%–35% net profit before ads ($7–$12 per tee, $14–$20 per hoodie). Charging $4.99 shipping instead of eating shipping inside a low retail price protects margin." }
+    ]
+  },
+  {
+    "slug": "calculators/break-even-roas-calculator",
+    "category": "Core Calculators",
+    "title": "Break-Even ROAS & Max CPA Calculator for E-Commerce Ads (2026)",
+    "meta_description": "Instantly calculate your exact Break-Even ROAS and Max Target CPA for Facebook, TikTok, and Google Ads across Shopify, Amazon, and Etsy.",
+    "h1": "Break-Even ROAS & Max Target CPA Calculator",
+    "lead": "Never burn ad budget blindly. Find the exact Return on Ad Spend (ROAS) and maximum Cost Per Acquisition (CPA) where every paid order turns profitable.",
+    "default_platform": "shopify",
+    "overrides": { "sale_price": 59.00, "cogs": 14.00, "shipping_cost": 6.00, "ad_cpa": 18.00 },
+    "faqs": [
+      { "q": "How is Break-Even ROAS calculated?", "a": "Break-Even ROAS = Gross Order Revenue divided by Contribution Profit Before Ads. For example, if a $50 order leaves $25 before ads, your Break-Even ROAS is 2.00x." }
+    ]
+  },
+  {
+    "slug": "compare/shopify-vs-etsy-fees",
+    "category": "Channel Comparisons",
+    "title": "Shopify vs Etsy Fees (2026): Which Makes More Net Profit?",
+    "meta_description": "Side-by-side 2026 profit comparison of Shopify vs Etsy fees. Enter one product's cost and price to see whether Shopify's low fees beat Etsy's built-in traffic.",
+    "h1": "Shopify vs. Etsy Fees & Profit Comparison (2026)",
+    "lead": "Shopify charges 2.9% + $0.30 (plus $39/mo) while Etsy charges ~9.5%+ plus $0.45—and up to 24.5% with Offsite Ads. Plug in your product below to see which wins at your ad CPA.",
+    "default_platform": "etsy",
+    "overrides": { "sale_price": 38.00, "shipping_charged": 4.99, "cogs": 10.00, "shipping_cost": 4.75, "ad_cpa": 4.00 },
+    "faqs": [
+      { "q": "When should an Etsy seller migrate to Shopify?", "a": "Once you generate repeat customers or spend on external social ads, Shopify typically saves $3–$8 per order in marketplace fees—easily covering the $39/mo Basic plan after ~10 monthly orders." }
+    ]
+  },
+  {
+    "slug": "compare/amazon-fba-vs-shopify-margins",
+    "category": "Channel Comparisons",
+    "title": "Amazon FBA vs Shopify Profit Margins (2026) — Live Calculator",
+    "meta_description": "Compare Amazon FBA (15% referral + FBA pick/pack) against Shopify (2.9% + paid ads) for the exact same SKU in seconds.",
+    "h1": "Amazon FBA vs. Shopify Margin Comparison (2026)",
+    "lead": "Amazon FBA takes 30%–40% in combined fees, while Shopify keeps fees near 3%—but requires paid acquisition. Test your exact SKU across both channels below.",
+    "default_platform": "amazon_fba",
+    "overrides": { "sale_price": 39.99, "cogs": 8.50, "shipping_cost": 1.25, "fulfillment_fee": 5.10, "ad_cpa": 6.00 },
+    "faqs": [
+      { "q": "Is Amazon FBA or Shopify more profitable?", "a": "Shopify usually delivers higher unit margin on branded, high-AOV ($50+) products with strong repeat rates. Amazon FBA often wins on fast-moving $20–$40 search-driven staples where organic Prime velocity lowers CPA." }
+    ]
+  },
+  {
+    "slug": "compare/tiktok-shop-vs-amazon-fba",
+    "category": "Channel Comparisons",
+    "title": "TikTok Shop vs Amazon FBA Fees & Profit Calculator (2026)",
+    "meta_description": "Compare TikTok Shop's 6% fee + creator commissions against Amazon FBA's 15% referral + fulfillment fees side by side.",
+    "h1": "TikTok Shop vs. Amazon FBA Profit Comparison (2026)",
+    "lead": "Compare TikTok Shop's 6% referral fee (plus optional 10%–15% creator affiliate split) directly against Amazon FBA's referral and fulfillment stack.",
+    "default_platform": "tiktok_shop",
+    "overrides": { "sale_price": 29.99, "cogs": 6.00, "shipping_cost": 4.75, "ad_cpa": 2.00 },
+    "faqs": [
+      { "q": "Does TikTok Shop have lower fees than Amazon FBA?", "a": "Yes on base commission (6% vs 15%), though once you add a 15% creator affiliate payout plus self-shipping, total cost per order often lands close to Amazon FBA." }
+    ]
+  },
+  {
+    "slug": "compare/ebay-vs-etsy-fees",
+    "category": "Channel Comparisons",
+    "title": "eBay vs Etsy Seller Fees (2026) — Side-by-Side Profit Calculator",
+    "meta_description": "Compare eBay's 13.6% + $0.40 final value fee against Etsy's 6.5% + 3% + $0.45 fee structure for vintage, crafts, and collectibles.",
+    "h1": "eBay vs. Etsy Seller Fee Comparison (2026)",
+    "lead": "Selling vintage, handmade, or niche collectibles? Compare eBay's 13.6% final value fee against Etsy's transaction + processing stack in one click.",
+    "default_platform": "ebay",
+    "overrides": { "sale_price": 42.00, "shipping_charged": 5.99, "cogs": 12.00, "shipping_cost": 5.50, "ad_cpa": 0.00 },
+    "faqs": [
+      { "q": "Which has lower fees: eBay or Etsy?", "a": "Without Etsy Offsite Ads, Etsy's combined ~9.5% + $0.45 is roughly 4% cheaper than eBay's 13.6% + $0.40. When Etsy Offsite Ads apply (12%–15%), eBay becomes noticeably cheaper." }
+    ]
+  },
+  {
+    "slug": "niches/etsy-digital-downloads-profit-calculator",
+    "category": "Niche Calculators",
+    "title": "Etsy Digital Downloads Profit Calculator (2026) — Templates & Printables",
+    "meta_description": "Calculate exact profit per sale for Etsy digital downloads, Notion templates, SVG bundles, and printable planners ($0 COGS & $0 shipping).",
+    "h1": "Etsy Digital Downloads & Printables Profit Calculator",
+    "lead": "With $0 COGS and $0 shipping, digital products keep ~82%–88% net profit per sale on Etsy. Model pricing tiers and ad spend to see how many daily downloads hit $100/day.",
+    "default_platform": "etsy",
+    "overrides": { "sale_price": 12.99, "shipping_charged": 0.00, "cogs": 0.00, "shipping_cost": 0.00, "ad_cpa": 1.25, "return_rate_pct": 0.5, "daily_units": 12 },
+    "faqs": [
+      { "q": "How much profit do you keep on a $10 Etsy digital download?", "a": "After the $0.20 listing fee, 6.5% transaction fee ($0.65), and 3% + $0.25 processing ($0.55), you keep $8.60 (86% margin) before Etsy Ads." }
+    ]
+  },
+  {
+    "slug": "niches/etsy-jewelry-fee-calculator",
+    "category": "Niche Calculators",
+    "title": "Etsy Handmade Jewelry Profit & Pricing Calculator (2026)",
+    "meta_description": "Price handmade rings, necklaces, and earrings on Etsy profitably after materials, packaging, shipping, and 2026 Etsy seller fees.",
+    "h1": "Etsy Handmade Jewelry Profit & Fee Calculator",
+    "lead": "Pre-loaded with typical jewelry material costs, lightweight First Class mail rates, and Etsy 2026 fees so you never underprice handcrafted pieces.",
+    "default_platform": "etsy",
+    "overrides": { "sale_price": 44.00, "shipping_charged": 4.50, "cogs": 9.50, "shipping_cost": 4.10, "ad_cpa": 4.00 },
+    "faqs": [
+      { "q": "What markup should handmade jewelry sellers use on Etsy?", "a": "Aim for at least 3.5x–4.5x your material + packaging cost to cover labor, Etsy fees, and promotional discounts while staying profitable." }
+    ]
+  },
+  {
+    "slug": "niches/etsy-candles-profit-calculator",
+    "category": "Niche Calculators",
+    "title": "Etsy Candle Business Profit & Pricing Calculator (2026)",
+    "meta_description": "Calculate soy candle margins on Etsy after wax, fragrance oil, jars, protective shipping, and 2026 Etsy fees.",
+    "h1": "Etsy Candle Profit & Shipping Margin Calculator",
+    "lead": "Candles are heavy and fragile—shipping cost makes or breaks your margin. Model jar + wax COGS, USPS Ground Advantage rates, and Etsy fees below.",
+    "default_platform": "etsy",
+    "overrides": { "sale_price": 26.00, "shipping_charged": 5.99, "cogs": 5.80, "shipping_cost": 6.20, "ad_cpa": 2.50 },
+    "faqs": [
+      { "q": "How can candle sellers improve Etsy profit margins?", "a": "Sell 2-pack or 3-pack gift bundles to spread the $6+ shipping cost across a $55–$75 order, instantly lifting net margin by 8%–12%." }
+    ]
+  },
+  {
+    "slug": "niches/shopify-dropshipping-roas-calculator",
+    "category": "Niche Calculators",
+    "title": "Shopify Dropshipping Profit & Break-Even ROAS Calculator (2026)",
+    "meta_description": "Check if your dropshipping product has enough margin for Meta or TikTok ads. Calculates COGS, supplier shipping, Shopify fees, chargebacks, and Break-Even ROAS.",
+    "h1": "Shopify Dropshipping Profit & ROAS Calculator",
+    "lead": "Before launching Meta or TikTok ad sets, verify your landed supplier cost, 5% refund buffer, and Break-Even ROAS to avoid scaling losers.",
+    "default_platform": "shopify",
+    "overrides": { "sale_price": 39.99, "cogs": 9.20, "shipping_cost": 4.80, "ad_cpa": 14.00, "return_rate_pct": 5.0 },
+    "faqs": [
+      { "q": "What is the minimum pricing rule for dropshipping in 2026?", "a": "Target at least a 3x retail-to-landed-cost ratio (e.g., $12 landed cost sold for $36–$42) so your Break-Even ROAS stays below 1.6x." }
+    ]
+  },
+  {
+    "slug": "niches/shopify-apparel-margin-calculator",
+    "category": "Niche Calculators",
+    "title": "Shopify Clothing & Apparel Brand Margin Calculator (2026)",
+    "meta_description": "Calculate clothing brand unit economics on Shopify including cut-and-sew or blank COGS, high apparel return rates, shipping, and paid ads.",
+    "h1": "Shopify Apparel & Clothing Brand Profit Calculator",
+    "lead": "Apparel faces higher sizing return rates (8%–15%). Model realistic return reserves alongside Shopify fees and Meta ad CPA.",
+    "default_platform": "shopify",
+    "overrides": { "sale_price": 68.00, "cogs": 16.50, "shipping_cost": 6.20, "ad_cpa": 21.00, "return_rate_pct": 10.0 },
+    "faqs": [
+      { "q": "Why do apparel stores need a higher return allowance?", "a": "Size exchanges and fit returns average 8%–15% in online fashion. Including return allowance in your unit calculator prevents cash-flow surprises." }
+    ]
+  },
+  {
+    "slug": "niches/shopify-supplement-roas-calculator",
+    "category": "Niche Calculators",
+    "title": "Shopify Supplement & Wellness Profit / ROAS Calculator (2026)",
+    "meta_description": "Model supplement bottle COGS, 3PL fulfillment, Shopify fees, and first-order Break-Even ROAS for DTC wellness brands.",
+    "h1": "Shopify Supplement & Wellness Margin Calculator",
+    "lead": "Supplements enjoy strong 70%–80% gross margins, letting you bid aggressively for new customers on Order #1 and profit heavily on subscriptions.",
+    "default_platform": "shopify",
+    "overrides": { "sale_price": 44.00, "cogs": 6.40, "shipping_cost": 4.90, "fulfillment_fee": 1.85, "ad_cpa": 18.00, "return_rate_pct": 3.0 },
+    "faqs": [
+      { "q": "What is a normal gross margin for DTC supplements?", "a": "Most profitable supplement brands maintain 70%–82% gross margin before ad spend, yielding a Break-Even ROAS around 1.35x–1.50x." }
+    ]
+  },
+  {
+    "slug": "niches/pod-tshirt-profit-calculator",
+    "category": "Niche Calculators",
+    "title": "Print-on-Demand T-Shirt Profit Calculator (2026) — Bella+Canvas 3001",
+    "meta_description": "Calculate exact profit per Print-on-Demand t-shirt (Bella+Canvas 3001 / Gildan 5000) on Etsy or Shopify using Printify or Printful.",
+    "h1": "Print-on-Demand T-Shirt Profit Calculator (2026)",
+    "lead": "Pre-loaded with typical Bella+Canvas 3001 print provider cost ($10.85) and shipping ($4.75) so you can dial in profitable tee pricing immediately.",
+    "default_platform": "pod",
+    "overrides": { "sale_price": 26.99, "shipping_charged": 4.99, "cogs": 10.85, "shipping_cost": 4.75, "ad_cpa": 2.50 },
+    "faqs": [
+      { "q": "How much should I sell a POD t-shirt for on Etsy?", "a": "Selling a Bella+Canvas 3001 tee for $24.99–$28.99 plus $4.99 shipping typically yields $9–$12 net profit before ads." }
+    ]
+  },
+  {
+    "slug": "niches/pod-hoodie-profit-calculator",
+    "category": "Niche Calculators",
+    "title": "Print-on-Demand Hoodie Profit Calculator (2026) — Gildan 18500",
+    "meta_description": "Calculate net profit on Print-on-Demand hoodies (Gildan 18500 / Comfort Colors) sold on Etsy, Shopify, or TikTok Shop.",
+    "h1": "Print-on-Demand Hoodie Profit & Pricing Calculator",
+    "lead": "Hoodies carry higher dollar profit per sale than tees—meaning fewer daily orders needed to hit $100/day net profit.",
+    "default_platform": "pod",
+    "overrides": { "sale_price": 48.99, "shipping_charged": 6.99, "cogs": 21.50, "shipping_cost": 7.40, "ad_cpa": 4.50 },
+    "faqs": [
+      { "q": "How many POD hoodies per day equal $100 profit?", "a": "At ~$15–$17 net profit per hoodie, just 6 to 7 hoodie orders per day crosses $100/day ($3,000/month)." }
+    ]
+  },
+  {
+    "slug": "niches/pod-mug-margin-calculator",
+    "category": "Niche Calculators",
+    "title": "Print-on-Demand Mug Profit Calculator (2026) — 11oz & 15oz Mugs",
+    "meta_description": "Calculate exact profit on Print-on-Demand ceramic mugs (11oz and 15oz) after Printify base cost, shipping, and Etsy fees.",
+    "h1": "Print-on-Demand Mug Margin Calculator (2026)",
+    "lead": "Ceramic mugs have low blank costs (~$4.50–$6.00) but higher shipping. Check your exact take-home profit before listing.",
+    "default_platform": "pod",
+    "overrides": { "sale_price": 17.99, "shipping_charged": 5.99, "cogs": 5.60, "shipping_cost": 6.20, "ad_cpa": 1.80 },
+    "faqs": [
+      { "q": "Are POD mugs still profitable on Etsy?", "a": "Yes—especially niche gift mugs priced at $16.99–$19.99 + $5.99 shipping, leaving $6–$8 net profit per order and even more on 2-mug bundles." }
+    ]
+  },
+  {
+    "slug": "niches/amazon-fba-beauty-margin-calculator",
+    "category": "Niche Calculators",
+    "title": "Amazon FBA Beauty & Skincare Profit Calculator (2026)",
+    "meta_description": "Model Amazon FBA Beauty category margins including the 8% low-price referral tier, FBA fulfillment, and PPC costs.",
+    "h1": "Amazon FBA Beauty & Personal Care Margin Calculator",
+    "lead": "Lightweight beauty products enjoy small-standard FBA rates and strong repeat purchase velocity. Model your unit economics below.",
+    "default_platform": "amazon_fba",
+    "overrides": { "sale_price": 24.99, "cogs": 4.20, "shipping_cost": 0.85, "fulfillment_fee": 3.65, "ad_cpa": 4.50 },
+    "faqs": [
+      { "q": "What is Amazon's Beauty referral fee?", "a": "Beauty products priced at $10 or less qualify for an 8% referral fee; items above $10 carry the standard 15% referral fee." }
+    ]
+  },
+  {
+    "slug": "niches/amazon-fba-home-kitchen-calculator",
+    "category": "Niche Calculators",
+    "title": "Amazon FBA Home & Kitchen Profit Calculator (2026)",
+    "meta_description": "Calculate Amazon FBA margins for Home & Kitchen products with 15% referral fee, large-standard fulfillment, and storage.",
+    "h1": "Amazon FBA Home & Kitchen Profit Calculator",
+    "lead": "Home & Kitchen items are often bulkier—make sure Large Standard FBA fulfillment and inbound placement fees leave 20%+ net margin.",
+    "default_platform": "amazon_fba",
+    "overrides": { "sale_price": 38.99, "cogs": 9.10, "shipping_cost": 1.80, "fulfillment_fee": 5.65, "ad_cpa": 5.50 },
+    "faqs": [
+      { "q": "What is the biggest margin killer in Home & Kitchen FBA?", "a": "Dimensional weight! Shaving 0.5 inches off your product box can drop your FBA size tier and save $1.50–$2.50 per unit." }
+    ]
+  },
+  {
+    "slug": "niches/tiktok-shop-affiliate-margin-calculator",
+    "category": "Niche Calculators",
+    "title": "TikTok Shop Creator Affiliate Margin Calculator (2026)",
+    "meta_description": "Find the maximum creator affiliate commission % you can afford on TikTok Shop while staying profitable after the 6% platform fee and shipping.",
+    "h1": "TikTok Shop Affiliate Commission Margin Calculator",
+    "lead": "Test 10%, 15%, or 20% creator payouts against your COGS and shipping so you can recruit affiliates aggressively without losing money per unit.",
+    "default_platform": "tiktok_shop",
+    "overrides": { "sale_price": 34.99, "cogs": 6.80, "shipping_cost": 4.90, "ad_cpa": 0.00, "preset_id": "standard_15aff" },
+    "faqs": [
+      { "q": "Can I offer 20% affiliate commission on TikTok Shop?", "a": "Yes if your landed cost + shipping stays below 35% of retail price. That leaves ~39% net margin after TikTok's 6% referral fee and 20% creator commission." }
+    ]
+  },
+  {
+    "slug": "niches/ebay-sneakers-fee-calculator",
+    "category": "Niche Calculators",
+    "title": "eBay Sneakers Resale Profit & Fee Calculator (2026)",
+    "meta_description": "Calculate eBay sneaker reseller net profit after fees, shipping boxes, and sourcing costs.",
+    "h1": "eBay Sneaker Reseller Profit & Fee Calculator",
+    "lead": "Quickly check take-home profit on sneaker flips on eBay before buying inventory at outlets or drops.",
+    "default_platform": "ebay",
+    "overrides": { "sale_price": 165.00, "shipping_charged": 14.95, "cogs": 95.00, "shipping_cost": 13.50, "ad_cpa": 0.00 },
+    "faqs": [
+      { "q": "Does eBay charge fees on sneakers over $150?", "a": "eBay periodically runs promotional reduced fees for athletic shoes in select tiers—verify your current seller hub tier or adjust the preset to model exact payout." }
+    ]
+  },
+  {
+    "slug": "niches/ebay-trading-cards-fee-calculator",
+    "category": "Niche Calculators",
+    "title": "eBay Trading Cards (Pokemon & Sports) Fee Calculator (2026)",
+    "meta_description": "Calculate exact profit on Pokemon, Magic, and Sports trading cards sold on eBay including Standard Envelope shipping and 13.6% fees.",
+    "h1": "eBay Trading Cards Profit & Fee Calculator",
+    "lead": "Built for card flippers and breakers—model eBay Standard Envelope ($1.25) or bubble mailer shipping alongside 13.6% + $0.40 fees.",
+    "default_platform": "ebay",
+    "overrides": { "sale_price": 22.00, "shipping_charged": 1.50, "cogs": 9.00, "shipping_cost": 1.35, "ad_cpa": 0.00 },
+    "faqs": [
+      { "q": "How do you stay profitable selling low-value trading cards on eBay?", "a": "Use eBay Standard Envelope for cards under $20 to keep shipping near $1.25, or bundle singles into $25+ lots so the $0.40 per-order fee doesn't eat your margin." }
+    ]
+  }
+]
