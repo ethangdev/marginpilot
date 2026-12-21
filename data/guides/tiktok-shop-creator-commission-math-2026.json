@@ -1,0 +1,36 @@
+{
+  "slug": "tiktok-shop-creator-commission-math-2026",
+  "title": "TikTok Shop 6% Fee + Affiliate Commissions: How Much Margin Do You Keep?",
+  "date": "2026-12-21",
+  "default_platform": "tiktok_shop",
+  "summary": "Exact 2026 TikTok Shop fee math, break-even ROAS benchmarks, and pricing guardrails for tiktok shop seller fees and affiliate commission margin.",
+  "sections": [
+    {
+      "heading": "1. Current 2026 TikTok Shop Fee Reality",
+      "body": "Viral in-app social commerce with $0 subscription, 6% US referral fee, and optional creator affiliate commissions. On a typical $29.99 order under the US 6% Referral + 10% Creator Affiliate tier, platform and payment fees alone remove $4.80 (16.0% of gross order value) before product COGS ($6.50), shipping ($4.80), or ads."
+    },
+    {
+      "heading": "2. Break-Even ROAS & Max Target CPA Math",
+      "body": "After subtracting COGS, shipping, fulfillment, and platform fees, this benchmark order leaves $13.89 in contribution profit before ad spend. That sets your hard Break-Even ROAS at 2.16x and your absolute ceiling CPA at $13.89. Any ad set above that CPA loses cash on every click."
+    },
+    {
+      "heading": "3. How Many Daily Orders Equal $100/Day Net Profit",
+      "body": "At an ad CPA of $2.00, net profit settles at $11.89 per order. Hitting $100/day net profit (~$3,000/month) requires roughly 9 orders per day. Raising average order value with 2-pack bundles or trimming COGS by $1.50 cuts that required daily order volume significantly."
+    },
+    {
+      "heading": "4. Actionable Margin Checklist",
+      "body": "Audit every SKU individually rather than relying on blended store averages. Test a 10% price increase or shipping spread adjustment in the interactive calculator below, and compare TikTok Shop side by side with Shopify, Etsy, Amazon FBA, and TikTok Shop."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a safe net profit margin on TikTok Shop in 2026?",
+      "a": "Most resilient TikTok Shop sellers target 20%\u201330% net profit margin after all fees, shipping, return reserves, and ads."
+    },
+    {
+      "q": "How do I quickly test multiple TikTok Shop SKUs at once?",
+      "a": "Use the MarginPilot Bulk CSV SKU Profitability Auditor below to flag negative-margin items and export an audited sheet in seconds."
+    }
+  ],
+  "overrides": {}
+}
