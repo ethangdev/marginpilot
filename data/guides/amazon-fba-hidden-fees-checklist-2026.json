@@ -1,0 +1,36 @@
+{
+  "slug": "amazon-fba-hidden-fees-checklist-2026",
+  "title": "7 Hidden Amazon FBA Fees That Quietly Erase 10% of Your Profit in 2026",
+  "date": "2026-12-22",
+  "default_platform": "amazon_fba",
+  "summary": "Exact 2026 Amazon FBA fee math, break-even ROAS benchmarks, and pricing guardrails for amazon fba hidden fees 2026 profit margin.",
+  "sections": [
+    {
+      "heading": "1. Current 2026 Amazon FBA Fee Reality",
+      "body": "Massive buyer intent with ~15% referral fee, per-unit FBA pick/pack fulfillment, storage, and PPC ad spend. On a typical $32.99 order under the Small Standard (15% referral + ~$3.40 FBA) tier, platform and payment fees alone remove $4.95 (15.0% of gross order value) before product COGS ($7.20), shipping ($1.15), or ads."
+    },
+    {
+      "heading": "2. Break-Even ROAS & Max Target CPA Math",
+      "body": "After subtracting COGS, shipping, fulfillment, and platform fees, this benchmark order leaves $14.94 in contribution profit before ad spend. That sets your hard Break-Even ROAS at 2.21x and your absolute ceiling CPA at $14.94. Any ad set above that CPA loses cash on every click."
+    },
+    {
+      "heading": "3. How Many Daily Orders Equal $100/Day Net Profit",
+      "body": "At an ad CPA of $4.95, net profit settles at $9.99 per order. Hitting $100/day net profit (~$3,000/month) requires roughly 11 orders per day. Raising average order value with 2-pack bundles or trimming COGS by $1.50 cuts that required daily order volume significantly."
+    },
+    {
+      "heading": "4. Actionable Margin Checklist",
+      "body": "Audit every SKU individually rather than relying on blended store averages. Test a 10% price increase or shipping spread adjustment in the interactive calculator below, and compare Amazon FBA side by side with Shopify, Etsy, Amazon FBA, and TikTok Shop."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a safe net profit margin on Amazon FBA in 2026?",
+      "a": "Most resilient Amazon FBA sellers target 20%\u201330% net profit margin after all fees, shipping, return reserves, and ads."
+    },
+    {
+      "q": "How do I quickly test multiple Amazon FBA SKUs at once?",
+      "a": "Use the MarginPilot Bulk CSV SKU Profitability Auditor below to flag negative-margin items and export an audited sheet in seconds."
+    }
+  ],
+  "overrides": {}
+}
