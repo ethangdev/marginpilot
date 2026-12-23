@@ -1,0 +1,36 @@
+{
+  "slug": "print-on-demand-shipping-spread-strategy",
+  "title": "Free Shipping vs. $4.99 Shipping on Print-on-Demand: Which Makes More Money?",
+  "date": "2026-12-23",
+  "default_platform": "pod",
+  "summary": "Exact 2026 Print-on-Demand fee math, break-even ROAS benchmarks, and pricing guardrails for print on demand free shipping vs paid shipping profit.",
+  "sections": [
+    {
+      "heading": "1. Current 2026 Print-on-Demand Fee Reality",
+      "body": "Zero-inventory custom apparel & merch fulfilled by Printify/Printful and sold via Etsy or Shopify. On a typical $33.98 order under the POD on Etsy (6.5% + 3% + $0.45) tier, platform and payment fees alone remove $3.68 (10.8% of gross order value) before product COGS ($10.85), shipping ($4.75), or ads."
+    },
+    {
+      "heading": "2. Break-Even ROAS & Max Target CPA Math",
+      "body": "After subtracting COGS, shipping, fulfillment, and platform fees, this benchmark order leaves $14.70 in contribution profit before ad spend. That sets your hard Break-Even ROAS at 2.31x and your absolute ceiling CPA at $14.70. Any ad set above that CPA loses cash on every click."
+    },
+    {
+      "heading": "3. How Many Daily Orders Equal $100/Day Net Profit",
+      "body": "At an ad CPA of $3.00, net profit settles at $11.70 per order. Hitting $100/day net profit (~$3,000/month) requires roughly 9 orders per day. Raising average order value with 2-pack bundles or trimming COGS by $1.50 cuts that required daily order volume significantly."
+    },
+    {
+      "heading": "4. Actionable Margin Checklist",
+      "body": "Audit every SKU individually rather than relying on blended store averages. Test a 10% price increase or shipping spread adjustment in the interactive calculator below, and compare Print-on-Demand side by side with Shopify, Etsy, Amazon FBA, and TikTok Shop."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a safe net profit margin on Print-on-Demand in 2026?",
+      "a": "Most resilient Print-on-Demand sellers target 20%\u201330% net profit margin after all fees, shipping, return reserves, and ads."
+    },
+    {
+      "q": "How do I quickly test multiple Print-on-Demand SKUs at once?",
+      "a": "Use the MarginPilot Bulk CSV SKU Profitability Auditor below to flag negative-margin items and export an audited sheet in seconds."
+    }
+  ],
+  "overrides": {}
+}
