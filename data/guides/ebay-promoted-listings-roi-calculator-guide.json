@@ -1,0 +1,36 @@
+{
+  "slug": "ebay-promoted-listings-roi-calculator-guide",
+  "title": "Are eBay Promoted Listings Worth It After the 13.6% Final Value Fee?",
+  "date": "2026-12-24",
+  "default_platform": "ebay",
+  "summary": "Exact 2026 eBay fee math, break-even ROAS benchmarks, and pricing guardrails for ebay promoted listings fee worth it profit calculation.",
+  "sections": [
+    {
+      "heading": "1. Current 2026 eBay Fee Reality",
+      "body": "High-velocity resale & niche marketplace with ~13.6% final value fee + $0.40 per-order fee. On a typical $51.50 order under the Most Categories (13.6% + $0.40) tier, platform and payment fees alone remove $7.40 (14.4% of gross order value) before product COGS ($16.00), shipping ($5.80), or ads."
+    },
+    {
+      "heading": "2. Break-Even ROAS & Max Target CPA Math",
+      "body": "After subtracting COGS, shipping, fulfillment, and platform fees, this benchmark order leaves $22.30 in contribution profit before ad spend. That sets your hard Break-Even ROAS at 2.31x and your absolute ceiling CPA at $22.30. Any ad set above that CPA loses cash on every click."
+    },
+    {
+      "heading": "3. How Many Daily Orders Equal $100/Day Net Profit",
+      "body": "At an ad CPA of $0.00, net profit settles at $22.30 per order. Hitting $100/day net profit (~$3,000/month) requires roughly 5 orders per day. Raising average order value with 2-pack bundles or trimming COGS by $1.50 cuts that required daily order volume significantly."
+    },
+    {
+      "heading": "4. Actionable Margin Checklist",
+      "body": "Audit every SKU individually rather than relying on blended store averages. Test a 10% price increase or shipping spread adjustment in the interactive calculator below, and compare eBay side by side with Shopify, Etsy, Amazon FBA, and TikTok Shop."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a safe net profit margin on eBay in 2026?",
+      "a": "Most resilient eBay sellers target 20%\u201330% net profit margin after all fees, shipping, return reserves, and ads."
+    },
+    {
+      "q": "How do I quickly test multiple eBay SKUs at once?",
+      "a": "Use the MarginPilot Bulk CSV SKU Profitability Auditor below to flag negative-margin items and export an audited sheet in seconds."
+    }
+  ],
+  "overrides": {}
+}
