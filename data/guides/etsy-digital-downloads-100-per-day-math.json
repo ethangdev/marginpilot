@@ -1,0 +1,36 @@
+{
+  "slug": "etsy-digital-downloads-100-per-day-math",
+  "title": "The Exact Unit Economics to Reach $100/Day With Etsy Digital Downloads",
+  "date": "2026-12-25",
+  "default_platform": "etsy",
+  "summary": "Exact 2026 Etsy fee math, break-even ROAS benchmarks, and pricing guardrails for etsy digital downloads profit margin 100 per day.",
+  "sections": [
+    {
+      "heading": "1. Current 2026 Etsy Fee Reality",
+      "body": "Built-in handmade & gift buyer traffic with $0.20 listing fee, 6.5% transaction fee, and 3% + $0.25 US processing. On a typical $38.99 order under the US Standard (6.5% + 3% + $0.45) tier, platform and payment fees alone remove $4.15 (10.7% of gross order value) before product COGS ($9.00), shipping ($4.60), or ads."
+    },
+    {
+      "heading": "2. Break-Even ROAS & Max Target CPA Math",
+      "body": "After subtracting COGS, shipping, fulfillment, and platform fees, this benchmark order leaves $21.24 in contribution profit before ad spend. That sets your hard Break-Even ROAS at 1.84x and your absolute ceiling CPA at $21.24. Any ad set above that CPA loses cash on every click."
+    },
+    {
+      "heading": "3. How Many Daily Orders Equal $100/Day Net Profit",
+      "body": "At an ad CPA of $3.50, net profit settles at $17.74 per order. Hitting $100/day net profit (~$3,000/month) requires roughly 6 orders per day. Raising average order value with 2-pack bundles or trimming COGS by $1.50 cuts that required daily order volume significantly."
+    },
+    {
+      "heading": "4. Actionable Margin Checklist",
+      "body": "Audit every SKU individually rather than relying on blended store averages. Test a 10% price increase or shipping spread adjustment in the interactive calculator below, and compare Etsy side by side with Shopify, Etsy, Amazon FBA, and TikTok Shop."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a safe net profit margin on Etsy in 2026?",
+      "a": "Most resilient Etsy sellers target 20%\u201330% net profit margin after all fees, shipping, return reserves, and ads."
+    },
+    {
+      "q": "How do I quickly test multiple Etsy SKUs at once?",
+      "a": "Use the MarginPilot Bulk CSV SKU Profitability Auditor below to flag negative-margin items and export an audited sheet in seconds."
+    }
+  ],
+  "overrides": {}
+}
